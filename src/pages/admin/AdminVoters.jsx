@@ -37,7 +37,6 @@ export const AdminVoters = () => {
         </div>
       </div>
 
-      {/* Filter and Search Toolbar */}
       <div className="filter-toolbar">
         <SearchBar
           value={searchTerm}
@@ -45,7 +44,6 @@ export const AdminVoters = () => {
           placeholder="Search by voter name, ID, email..."
           style={{ width: '320px' }}
         />
-
 
         <div className="filter-group">
           <select
@@ -136,7 +134,7 @@ export const AdminVoters = () => {
                       </span>
                     </td>
                     <td>
-                      {/* Two per row, equal width, centred under the column. */}
+
                       <div
                         style={{
                           display: 'grid',
@@ -192,7 +190,6 @@ export const AdminVoters = () => {
         </div>
       )}
 
-      {/* Voter KYC Review Modal */}
       <VoterDetailModal
         isOpen={Boolean(voterToReview)}
         onClose={() => setVoterToReview(null)}
@@ -201,7 +198,6 @@ export const AdminVoters = () => {
         onReject={(voter) => setVoterToReject(voter)}
       />
 
-      {/* Voter KYC Rejection Modal */}
       <RejectionModal
         isOpen={Boolean(voterToReject)}
         onClose={() => setVoterToReject(null)}
