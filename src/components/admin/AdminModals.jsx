@@ -1,3 +1,4 @@
+import { defaultEndDate } from '../../utils/date';
 import React, { useState, useEffect } from 'react';
 import { Modal } from '../common/Modals';
 import { InputField } from '../common/FormFields';
@@ -26,16 +27,16 @@ export const AddCategoryModal = ({
       setFormData({
         name: initialData.name || '',
         description: initialData.description || '',
-        startDate: initialData.startDate || '2026-08-20T09:00',
-        endDate: initialData.endDate || '2026-08-30T18:00',
+        startDate: initialData.startDate || defaultEndDate(0),
+        endDate: initialData.endDate || defaultEndDate(),
         eligibility: initialData.eligibility || 'All Verified Voters'
       });
     } else {
       setFormData({
         name: '',
         description: '',
-        startDate: '2026-08-20T09:00',
-        endDate: '2026-08-30T18:00',
+        startDate: defaultEndDate(0),
+        endDate: defaultEndDate(),
         eligibility: 'All Verified Voters'
       });
     }
@@ -284,8 +285,6 @@ const VoterDetailField = ({ label, value }) => (
   </div>
 );
 
-// Read-only review sheet for one voter: everything an admin needs to make the
-// KYC call, with Approve / Reject available straight from the modal.
 export const VoterDetailModal = ({
   isOpen,
   onClose,
