@@ -11,7 +11,7 @@ export const AdminCategories = () => {
   const [searchTerm, setSearchTerm] = useState('');
   const [isAddModalOpen, setIsAddModalOpen] = useState(false);
   const [editingCategory, setEditingCategory] = useState(null);
-  const [viewMode, setViewMode] = useState('grid'); // 'grid' | 'table'
+  const [viewMode, setViewMode] = useState('grid'); 
 
   const filteredCategories = categories.filter(c =>
     c.name.toLowerCase().includes(searchTerm.toLowerCase()) ||
@@ -55,7 +55,6 @@ export const AdminCategories = () => {
         </div>
       </div>
 
-      {/* Filter and Search Toolbar */}
       <div className="filter-toolbar">
         <SearchBar
           value={searchTerm}
@@ -163,7 +162,6 @@ export const AdminCategories = () => {
         </div>
       )}
 
-      {/* Add / Edit Category Modal */}
       <AddCategoryModal
         isOpen={isAddModalOpen}
         onClose={() => setIsAddModalOpen(false)}
