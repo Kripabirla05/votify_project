@@ -1,0 +1,16 @@
+{
+  "complaints": [
+    {
+      "subject": "SERVER CRASH ",
+      "category": "Complaint",
+      "description": "Server is crashing/unreachable while accessing the Votify portal, preventing submission of complaints and normal portal usage.",
+      "complaintId": "CMP-1797299567673",
+      "email": "nikhil@gmail.com",
+      "name": "nikhil ",
+      "status": "Pending",
+      "response": "",
+      "updatedAt": "2026-12-15T01:52:47.673Z",
+      "id": 1
+    }
+  ]
+}
